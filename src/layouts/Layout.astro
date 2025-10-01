@@ -1,3 +1,9 @@
+---
+import '../styles/global.css'
+import HeaderComponents from '../components/HeaderComponents.astro';
+import FooterComponents from '../components/FooterComponents.astro'
+---
+
 <!doctype html>
 <html lang="en">
 	<head>
@@ -8,15 +14,8 @@
 		<title>Astro Basics</title>
 	</head>
 	<body>
+		<HeaderComponents/>
 		<slot />
+		<FooterComponents/>
 	</body>
 </html>
-
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>
